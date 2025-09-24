@@ -1,0 +1,314 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    position: relative;
+    font-family: sans-serif;
+}
+body{
+    background-color: rgb(209, 209, 209);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loginwrapper{
+    width: 70%;
+    height: 550px;
+    border-radius: 17px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 70px;
+    overflow: hidden;
+    box-shadow: 1px 4px 8px 0px rgba(70, 70, 70, 0.755);
+}
+.loginwrapper2{
+    position: absolute;
+    background-color: white;
+    inset: 30px;
+    display: flex;
+    
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+   z-index: 1;
+   
+}
+
+.image{
+    width: 50%;
+    height: 100%;
+    border-right: 2px solid rgba(128, 128, 128, 0.807);
+margin-right: 23px;
+}
+
+/*loginwrapper::before{
+    bottom: 50%;
+    right: 50%;
+    width: 100%;
+    height: 100%;
+    content: "";
+    position: absolute;
+    background: linear-gradient(rgb(0, 160, 213),rgb(0, 160, 213),transparent);
+    animation: backrotation 6s infinite ;
+    animation-timing-function: linear;
+    transform-origin: bottom right;
+
+}
+.loginwrapper::after{
+    bottom: 50%;
+    right: 50%;
+    width: 100%;
+    height: 100%;
+    content: "";
+    position: absolute;
+    background: linear-gradient(rgb(40, 32, 116),rgb(40, 32, 116),transparent);
+    animation: backrotation 6s infinite ;
+    animation-timing-function: linear;
+    transform-origin: bottom right;
+    animation-delay: -3s;
+}
+@keyframes backrotation {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}*/
+
+#loginimage{
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+    inset: 15px;
+    position: absolute;
+    user-select: none;
+    
+}
+#loginimage img{
+width: 47%;
+height: 47%;
+left: 24%;
+}
+#loginimage ul{
+    margin: auto;
+    width: fit-content;
+    list-style-type: lower-roman;
+    font-size: 16px;
+    color: rgb(70, 64, 64);
+    line-height: 24px;
+}
+#inheading{
+    width: min-content;
+    margin: auto;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+color: rgb(22, 22, 65);
+margin-top: 15px;
+}
+.header{
+    display: flex;
+    justify-content: flex-start;
+}
+#logos{
+    height: 90px;
+    width: 90px;
+}
+#logos img{
+    width: inherit;
+    height: inherit;
+}
+#sticker {
+    position: absolute;
+    width: 51px;
+    height: 10px;
+    background-color: white;
+    top: 71%;
+    left: 73%;
+}
+#name-of-company{
+    padding: 15px;
+    padding-left: 20px;
+    padding-top: 20px;
+    font-size: 28px;
+    font-weight: 800;
+    color: rgb(57, 35, 6);
+}
+#usernameverify{
+    width: 100%;
+    height: 100%;
+}
+#loginform{
+   
+    padding-top: 0px;
+    width: 50%;
+    height: 100%;
+    border: 1px solid rgb(175, 175, 175);
+    border-radius: 15px;
+    margin-left: 10px;
+    overflow: hidden;
+}
+#progress_container{
+    margin: 0px;
+    padding: 0px;
+    height: 5px;
+    width: 100%;
+}
+#runner{
+    left: 0px;
+    width: 100px;
+    height: 100%;
+    background-color: blue;
+    border-radius: 15px;
+    animation-name: running;
+    animation-duration: 1.5s;  
+    animation-delay: 0s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+@keyframes running {
+    0% {left: -100px; border-radius: 15px; }
+    100% {left: 500px; border-radius: 15px;}
+}
+#helloname{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: rgb(0, 0, 83);
+}
+.form-items{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+#loginform form{
+    width: 100%;
+    margin-top: 0px;
+}
+.heading{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+margin: 10px 0px;
+margin-bottom: 5px;
+margin-top: 15px;
+}
+.inner {
+    padding-top: 10px;
+    margin-top: 25px;
+}
+.ininp{
+    width: 350px;
+    border: none;
+    border-bottom: 1px double rgb(53, 52, 52);
+    outline: none;
+    margin-bottom: 15px;
+    padding: 12px ;
+    background-color: transparent;
+    font-size: 21px;
+    color: rgb(3, 3, 80);
+    border: 2px solid rgb(201, 201, 201);
+    border-radius: 5px;
+
+}
+.labels{
+    position: absolute;
+    top: 22px;
+    left: 19px;
+    z-index: -1;
+    color: rgb(79, 79, 79);
+    font-size: 20px;
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease;
+}
+
+.inner input:valid + .labels , .inner input:focus + .labels{
+    z-index: 20;
+    top:1px;
+    left: 19px;
+    font-size: 16px;
+    background-color: rgb(255, 255, 255);
+    color: blue;
+
+}
+.ininp:valid  , .ininp:focus {
+    border: 2px solid blue;
+}
+
+.show-passwo label{
+    display: inline-block;
+    padding: 10px 10px;
+    font-size: 16px;
+    color: rgb(55, 54, 54);
+}
+.check-boxes{
+    margin-left:92px;
+    margin-top: 15px;
+}
+.submit-button{
+    width: 300px;
+    background-color: rgb(208, 32, 12);
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    padding: 10px;
+    outline: none;
+    border-radius: 7px;
+    border: none;
+    box-shadow: 0px 3px 7px 0px rgb(151, 149, 149);
+    margin-top: 25px;
+    cursor: pointer;
+}
+.submit-button:hover{
+    background-color: rgb(9, 88, 5);
+    
+}
+.submit-button:active{
+    background-color: rgb(12, 146, 5);
+    
+}
+#verstatus , #verstatuspas{
+    margin: auto;
+    color: rgb(3, 181, 3);
+    font-size: 20px;
+    text-align: center;
+display: flex;
+justify-content: center;
+
+}
+#verstatus div , #verstatuspas div{
+    margin: auto;
+    color: rgb(3, 181, 3);
+    font-size: 20px;
+    text-align: center;
+display: flex;
+justify-content: center;
+
+}
+#verstatus span ,#verstatuspas span{
+    display: inline-block;
+    
+}
+#captchabox {
+    width: 284px;
+    margin: auto;
+    margin-top: 15px;
+    height: 82px;
+}
+.fusn{
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    color: rgb(1, 1, 192);
+    font-family: sans-serif;
+    left: 70px;
+    margin-top: 15px ;
+}
+.fusn:hover{
+    color: rgb(15, 15, 255);
+    text-decoration: underline;
+}

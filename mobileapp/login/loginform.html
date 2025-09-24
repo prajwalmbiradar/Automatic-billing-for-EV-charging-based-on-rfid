@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 , maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="loginform.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,200&family=Roboto+Slab&display=swap"
+            rel="stylesheet">
+       
+        <script src="loginform.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer>
+
+    </script>
+    <title>login here</title>
+</head>
+
+<body>
+    <div class="loginwrapper">
+        <div class="loginwrapper2">
+            <!--- <div class="image">
+                <div id="loginimage">
+                    <div class="header">
+                        <div id="logos"><img src="company-logo.png" alt="logo">
+                            <div id="sticker"></div>
+                        </div>
+                        <div id="name-of-company">Stock one</div>
+                    </div>
+                    <img src="loginb.png" alt="login">
+                    <div class="" id="instructions">
+                        <div id="inheading">Instructions</div>
+                        <ul>
+                            <li>Never share login credentials with anyone.</li>
+                            <li>keep otp confidential while logging in.</li>
+                            <li>Sign out of your account while leaving.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div> --->
+            <div class="loginitemcontainer">
+                <div id="progress_container" style="display: none;">
+                    <div id="runner"></div>
+                 <!---  <div class="progresswindow"></div> -->
+                </div>
+                <div class="header">
+                    <div id="logos"><img src="company-logo.png" alt="logo">
+                        <div id="sticker"></div>
+                    </div>
+                   <div id="name-of-company">Stock one</div> 
+                </div>
+                <div id="loginform">
+        
+
+                    <div class="heading form-items">Login</div>
+
+                    <form name="crform" id="logform">
+
+
+                        <div id="usernameverify">
+                            <div id="verstatus"> &nbsp;</div>
+                            <div class="user-name form-items">
+                                <div class="user inner"><input type="text" name="username" id="username" required
+                                        class="ininp">
+                                    <div class="labels">username</div>
+                                </div>
+                            </div>
+                            <div class="fusn">forgot username?</div>
+                            <div class="fusn">create account</div>
+                            <div id="captchabox"><div class="g-recaptcha"  data-sitekey="6LcH6ConAAAAAIUdaNn4Jk1VxTCBoSp-mOrOXo33"></div></div>
+                            <div class="captcha form-items"><input type="button" class="submit-button"
+                                    onclick="submitf()" value="submit"></div>
+                        </div>
+
+
+                        <div id="passwordverify" style="display: none;">
+                            <div id="verstatuspas"></div>
+                            <div id="helloname"></div>
+                            <div class="user-name form-items">
+                                <div class="user inner"><input type="password" name="password" id="password" required
+                                        class="ininp">
+                                    <div class="labels">password</div>
+                                </div>
+                            </div>
+                            <div class="show-passwo fusn" onclick="showp()" style="user-select: none; "><input
+                                    type="checkbox" name="show-password" id="show-password"><label
+                                    for="show-password">Show
+                                    password</label></div>
+
+                            <div class="captcha form-items"><input type="button" class="submit-button"
+                                    onclick="submitpas()" value="submit"></div>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="dashboard.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,200&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <div class="container">
+        <div id="navigation">
+            <div class="logo">
+
+                <div id="logos"><img src="company-logo.png" alt="logo">
+
+                </div>
+                <!--- <div id="name-of-company">Stock one</div> ---->
+
+            </div>
+            <div id="navbar">
+                <ul id="navigationul">
+                    <a href="dashboard.html" class="nav-items" >
+                    <li>
+                        <div class="material-symbols-outlined icons">house</div>
+                        <div class="navtext"> Overview </div>
+                    </li></a>
+                    <a href="transactions.html" class="nav-items" id="active">
+                        <li>
+                            <div class="material-symbols-outlined icons">receipt_long</div>
+                            <div class="navtext"> Transactions </div>
+                        </li>
+                    </a>
+                    <li class="nav-items">
+                        <div class="material-symbols-outlined icons">distance</div>
+                        <div class="navtext"> Nearest station </div>
+                    </li>
+                    <li class="nav-items">
+                        <div class="material-symbols-outlined icons">account_balance_wallet</div>
+                        <div class="navtext"> Accounts </div>
+                    </li>
+                    <li class="nav-items">
+                        <div class="material-symbols-outlined icons">monitoring</div>
+                        <div class="navtext"> stats </div>
+                    </li>
+                    <li class="nav-items">
+                        <div class="material-symbols-outlined icons">contact_support</div>
+                        <div class="navtext"> Support </div>
+                    </li>
+                    <li class="nav-items">
+                        <div class="material-symbols-outlined icons">settings</div>
+                        <div class="navtext"> Settings </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="contact">
+                &nbsp;
+            </div>
+            <div class="setting">
+                <div class="material-symbols-outlined icons">Logout</div>
+                <div class="navtext"> Logout </div>
+            </div>
+        </div>
+        <div id="content">
+            <div id="header">
+                <div class="name_search">
+                    <div class="welcome">
+                        <div class="welcometext" style="font-size: 33px; font-weight: bold;">Transactions</div>
+
+                    </div>
+                </div>
+                <div class="search">
+                    <div class="input"><input type="text" name="search" id="search" placeholder="search"></div>
+                    <div class="notification">
+                        <div class="material-symbols-outlined icons">notifications_active</div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="main_flex" style="justify-content: center;">
+                <div class="box3 shadow" style="width: 55%; height: 100%;">
+                    <ul id="trans">
+                        <li>
+                            <div class="upper">
+                                <div class="place">RVCE Bangalore</div>
+                                <div class="amount" style="color: green;"><span>₹</span> 100</div>
+                            </div>
+                            <div class="dates">01/09/20203</div>
+                        </li>
+                        <li>
+                            <div class="upper">
+                                <div class="place">RVCE Bangalore</div>
+                                <div class="amount" style="color: green;"><span>₹</span> 200</div>
+                            </div>
+                            <div class="dates">01/09/20203</div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
