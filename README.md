@@ -220,14 +220,6 @@ Note:
 
 ---
 
-## Security Recommendations
-- Replace plain text password storage with bcrypt hashes.
-- Replace string-concatenated SQL queries with parameterized queries.
-- Use cryptographically secure tokens (e.g., `crypto.randomBytes(32).toString('hex')`) and enforce token expiry everywhere.
-- Sanitize all outputs rendered in HTML to prevent XSS.
-
----
-
 ## API (Selected Endpoints)
 - `POST /form_validate`  body: `username`, `recaptcha` → `{auth: 'userfound', name: '...'} | {auth: 'usernotfound' | 'blocked' | 'invalidcap'}`
 - `POST /pas_validate`   body: `username`, `password` → `{auth: 'success', token: '...'} | {auth: 'wrong'}`
@@ -237,43 +229,3 @@ Note:
 
 ---
 
-## Prepare and Push to GitHub
-1) Initialize Git (if not already):
-```
- git init
-```
-2) Create a `.gitignore` (recommended):
-```
- node_modules/
- .env
- .DS_Store
- Thumbs.db
-```
-3) Commit:
-```
- git add .
- git commit -m "Initial commit: Automatic Billing System with Arduino RFID integration"
-```
-4) Create a new repo on GitHub and push:
-```
- git remote add origin https://github.com/<your-username>/<your-repo>.git
- git branch -M main
- git push -u origin main
-```
-
----
-
-## Roadmap / Improvements
-- Replace hard-coded secrets with environment variables; add `.env.example`.
-- Add `package.json` scripts (e.g., `start`, `dev`).
-- Fix `/` route to redirect to `/loginresponse`.
-- Parameterize SQL and implement password hashing.
-- Enforce token expiry on protected endpoints.
-- Deduplicate static assets to reduce repetition.
-- Add Docker and optional docker-compose for local MySQL + app stack.
-- Add tests for backend endpoints.
-
----
-
-## License
-Choose a license (e.g., MIT) and add a LICENSE file if you plan to make this public.
